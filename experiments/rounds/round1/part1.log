@@ -1,0 +1,47 @@
+step 0: start with 126700 points
+step 1: after removing floor/ceiling/unlabeled -> 78688 points
+step 2: after height cut (-1.4 < y < -0.1) -> 44041 points
+step 3: after removing stray points -> 40949 points
+kept 40949 of 126700 points -> part1_output/map.npz
+
+theta = 0.25 m, step = 0.35 m, goal bias = 0.15, max iterations = 5000
+tc_01: go to cooktop
+  goal (0.65, -1.36), 0.27 m from the cooktop points, 42714 reachable pixels
+  found=True iterations=508 candidates=507 accepted=208 rejected_by F1=171 F2=152 F3=25 path_edges=43 path_length=15.13m time=0.6s
+tc_01 -> part1_output/tc_01/record.ttl
+tc_02: go to stair
+  goal (5.23, 6.80), 0.25 m from the stair points, 42714 reachable pixels
+  found=True iterations=2133 candidates=2130 accepted=1232 rejected_by F1=703 F2=214 F3=11 path_edges=67 path_length=22.26m time=2.1s
+tc_02 -> part1_output/tc_02/record.ttl
+tc_03: go to desk
+  goal (3.65, 3.29), 0.25 m from the desk points, 42714 reachable pixels
+  found=True iterations=323 candidates=324 accepted=176 rejected_by F1=87 F2=61 F3=0 path_edges=25 path_length=8.88m time=0.4s
+tc_03 -> part1_output/tc_03/record.ttl
+tc_04: go to lamp
+  goal (-1.80, 6.29), 0.25 m from the lamp points, 42714 reachable pixels
+  found=True iterations=113 candidates=114 accepted=39 rejected_by F1=72 F2=0 F3=3 path_edges=26 path_length=9.63m time=0.2s
+tc_04 -> part1_output/tc_04/record.ttl
+tc_05: go to refrigerator
+  goal (1.24, -0.79), 0.25 m from the refrigerator points, 42714 reachable pixels
+  found=True iterations=349 candidates=350 accepted=159 rejected_by F1=105 F2=98 F3=16 path_edges=30 path_length=10.96m time=0.5s
+tc_05 -> part1_output/tc_05/record.ttl
+tc_06: go to sofa
+  goal (0.23, 6.83), 0.25 m from the sofa points, 42714 reachable pixels
+  found=False iterations=5000 candidates=4906 accepted=3182 rejected_by F1=347 F2=1278 F3=144 path_edges=0 path_length=0.00m time=5.2s
+tc_06 -> part1_output/tc_06/record.ttl
+tc_07: go to rug
+  goal (-0.54, 2.93), 0.03 m from the rug points, 42714 reachable pixels
+  found=True iterations=3035 candidates=3025 accepted=452 rejected_by F1=2429 F2=0 F3=912 path_edges=29 path_length=9.12m time=3.5s
+tc_07 -> part1_output/tc_07/record.ttl
+tc_08: go to rack
+  goal (4.07, 3.82), 0.25 m from the rack points, 42714 reachable pixels
+  found=True iterations=1958 candidates=1941 accepted=1059 rejected_by F1=637 F2=194 F3=77 path_edges=35 path_length=12.24m time=2.0s
+tc_08 -> part1_output/tc_08/record.ttl
+tc_09: go to door
+  goal (2.20, 3.88), 0.25 m from the door points, 42714 reachable pixels
+  found=True iterations=5 candidates=6 accepted=5 rejected_by F1=1 F2=0 F3=0 path_edges=2 path_length=1.05m time=0.1s
+tc_09 -> part1_output/tc_09/record.ttl
+tc_10: go to chair
+  goal (-1.35, 5.94), 0.25 m from the chair points, 42714 reachable pixels
+  found=True iterations=1 candidates=2 accepted=2 rejected_by F1=0 F2=0 F3=0 path_edges=2 path_length=0.56m time=0.1s
+tc_10 -> part1_output/tc_10/record.ttl

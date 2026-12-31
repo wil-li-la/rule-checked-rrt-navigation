@@ -1,0 +1,10 @@
+tc_01:  0 collisions over 1849 steps driving the claimed path of 47 points| Stopped 0.52 m from the nearest cooktop|
+tc_02:  0 collisions over 2371 steps driving the claimed path of 59 points| Stopped 0.51 m from the nearest stair|
+tc_03:  0 collisions over 991 steps driving the claimed path of 25 points| Stopped 0.35 m from the nearest desk|
+tc_04:  0 collisions over 1109 steps driving the claimed path of 29 points| Stopped 0.20 m from the nearest lamp|
+tc_05:  0 collisions over 977 steps driving the claimed path of 29 points| Stopped 0.31 m from the nearest refrigerator|
+tc_06:  0 collisions over 1441 steps driving the claimed path of 31 points| Stopped 0.42 m from the nearest sofa|
+tc_07:  0 collisions over 1218 steps driving the claimed path of 39 points| Stopped 0.19 m from the nearest rug|
+tc_08:  0 collisions over 1507 steps driving the claimed path of 36 points| Stopped 0.38 m from the nearest rack|
+tc_09:  0 collisions over 1268 steps driving the claimed path of 32 points| Stopped 0.38 m from the nearest door|
+tc_10:  0 collisions over 242 steps driving the claimed path of 5 points| Stopped 0.51 m from the nearest chair|

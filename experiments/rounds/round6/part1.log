@@ -1,0 +1,79 @@
+step 0: start with 126700 points
+step 1: after removing floor/ceiling/unlabeled -> 78688 points
+step 2: after height cut (-1.4 < y < -0.1) -> 44041 points
+step 3: after removing stray points -> 40949 points
+kept 40949 of 126700 points -> part1_output/map.npz
+
+theta = 0.25 m, step = 0.35 m, goal bias = 0.15, max iterations = 5000
+tc_01: go to cooktop
+  cluster with 66 points: nothing with clearance >= 0.40 m
+  5 goal clusters, using one with 66 points, centroid (-0.93, -1.28), goal is 0.57 m outside its convex hull, clearance 0.36 m (needed 0.35)
+  goal (-0.16, -1.18), 0.78 m from the centroid, 36228 reachable pixels
+  found=True iterations=592 candidates=589 accepted=273 rejected_by F1=238 F2=103 F3=49 path_edges=48 path_length=17.31m time=2.0s
+tc_01 -> part1_output/tc_01/record.ttl
+tc_02: go to stair
+  3 goal clusters, using one with 494 points, centroid (5.34, 6.06), goal is 0.48 m outside its filled footprint, clearance 0.41 m (needed 0.40)
+  goal (5.53, 7.66), 1.62 m from the centroid, 36228 reachable pixels
+  found=True iterations=566 candidates=566 accepted=208 rejected_by F1=347 F2=18 F3=0 path_edges=57 path_length=20.38m time=0.7s
+tc_02 -> part1_output/tc_02/record.ttl
+tc_03: go to desk
+  3 goal clusters, using one with 170 points, centroid (3.98, 2.50), goal is 0.41 m outside its filled footprint, clearance 0.41 m (needed 0.40)
+  goal (3.24, 2.48), 0.74 m from the centroid, 36228 reachable pixels
+  found=True iterations=305 candidates=306 accepted=165 rejected_by F1=133 F2=8 F3=0 path_edges=27 path_length=9.39m time=0.5s
+tc_03 -> part1_output/tc_03/record.ttl
+tc_04: go to lamp
+  3 goal clusters, using one with 129 points, centroid (-1.49, 6.75), goal is 0.40 m outside its convex hull, clearance 0.40 m (needed 0.40)
+  goal (-1.91, 6.20), 0.69 m from the centroid, 36228 reachable pixels
+  found=True iterations=156 candidates=157 accepted=60 rejected_by F1=82 F2=12 F3=4 path_edges=27 path_length=9.73m time=0.4s
+tc_04 -> part1_output/tc_04/record.ttl
+tc_05: go to refrigerator
+  6 goal clusters, using one with 567 points, centroid (1.66, -0.11), goal is 0.41 m outside its filled footprint, clearance 0.41 m (needed 0.40)
+  goal (1.18, 0.04), 0.50 m from the centroid, 36228 reachable pixels
+  found=True iterations=249 candidates=250 accepted=154 rejected_by F1=48 F2=51 F3=6 path_edges=33 path_length=11.91m time=0.5s
+tc_05 -> part1_output/tc_05/record.ttl
+tc_06: go to sofa
+  18 goal clusters, using one with 799 points, centroid (0.51, 8.69), goal is 0.41 m outside its filled footprint, clearance 0.41 m (needed 0.40)
+  goal (1.30, 7.84), 1.16 m from the centroid, 36228 reachable pixels
+  found=True iterations=420 candidates=420 accepted=150 rejected_by F1=268 F2=2 F3=0 path_edges=35 path_length=12.42m time=0.6s
+tc_06 -> part1_output/tc_06/record.ttl
+tc_07: go to rug
+  cluster with 618 points: nothing with clearance >= 0.40 m
+  cluster with 618 points: nothing with clearance >= 0.35 m
+  cluster with 618 points: nothing with clearance >= 0.30 m
+  cluster with 618 points: nothing with clearance >= 0.25 m
+  cluster with 618 points: no usable goal pixel, trying the next one
+  cluster with 502 points: nothing with clearance >= 0.40 m
+  cluster with 502 points: nothing with clearance >= 0.35 m
+  cluster with 502 points: nothing with clearance >= 0.30 m
+  cluster with 502 points: nothing with clearance >= 0.25 m
+  cluster with 502 points: no usable goal pixel, trying the next one
+  cluster with 11 points is too small, skipped
+  cluster with 5 points is too small, skipped
+  cluster with 4 points is too small, skipped
+  cluster with 4 points is too small, skipped
+  cluster with 3 points is too small, skipped
+  cluster with 2 points is too small, skipped
+  cluster with 2 points is too small, skipped
+  cluster with 2 points is too small, skipped
+  cluster with 1 points is too small, skipped
+  cluster with 1 points is too small, skipped
+  cluster with 1 points is too small, skipped
+  cluster with 1 points is too small, skipped
+  cluster with 1 points is too small, skipped
+  NO GOAL: no usable goal pixel near any cluster of the goal object
+tc_07 -> part1_output/tc_07/record.ttl
+tc_08: go to rack
+  2 goal clusters, using one with 136 points, centroid (3.65, 4.18), goal is 0.41 m outside its filled footprint, clearance 0.41 m (needed 0.40)
+  goal (3.57, 3.55), 0.63 m from the centroid, 36228 reachable pixels
+  found=True iterations=536 candidates=536 accepted=204 rejected_by F1=314 F2=14 F3=38 path_edges=32 path_length=11.46m time=0.7s
+tc_08 -> part1_output/tc_08/record.ttl
+tc_09: go to door
+  56 goal clusters, using one with 944 points, centroid (-2.12, 0.47), goal is 0.39 m outside its convex hull, clearance 0.41 m (needed 0.40)
+  goal (-2.12, 0.93), 0.47 m from the centroid, 36228 reachable pixels
+  found=True iterations=209 candidates=210 accepted=99 rejected_by F1=101 F2=37 F3=0 path_edges=32 path_length=11.50m time=0.4s
+tc_09 -> part1_output/tc_09/record.ttl
+tc_10: go to chair
+  41 goal clusters, using one with 1101 points, centroid (-0.34, 4.03), goal is 0.41 m outside its filled footprint, clearance 0.41 m (needed 0.40)
+  goal (-0.34, 4.86), 0.84 m from the centroid, 36228 reachable pixels
+  found=True iterations=16 candidates=18 accepted=8 rejected_by F1=3 F2=0 F3=9 path_edges=5 path_length=2.06m time=0.2s
+tc_10 -> part1_output/tc_10/record.ttl

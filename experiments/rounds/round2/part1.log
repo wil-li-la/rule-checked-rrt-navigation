@@ -1,0 +1,57 @@
+step 0: start with 126700 points
+step 1: after removing floor/ceiling/unlabeled -> 78688 points
+step 2: after height cut (-1.4 < y < -0.1) -> 44041 points
+step 3: after removing stray points -> 40949 points
+kept 40949 of 126700 points -> part1_output/map.npz
+
+theta = 0.25 m, step = 0.35 m, goal bias = 0.15, max iterations = 5000
+tc_01: go to cooktop
+  5 goal clusters, biggest has 66 points, centroid (-0.93, -1.28)
+  goal (-0.31, -1.27), 0.63 m from the centroid, 42714 reachable pixels
+  found=False iterations=5000 candidates=4886 accepted=3235 rejected_by F1=288 F2=1295 F3=144 path_edges=0 path_length=0.00m time=5.3s
+tc_01 -> part1_output/tc_01/record.ttl
+tc_02: go to stair
+  3 goal clusters, biggest has 494 points, centroid (5.34, 6.06)
+  goal (5.20, 6.77), 0.72 m from the centroid, 42714 reachable pixels
+  found=True iterations=2026 candidates=2021 accepted=1149 rejected_by F1=687 F2=203 F3=11 path_edges=64 path_length=22.28m time=2.1s
+tc_02 -> part1_output/tc_02/record.ttl
+tc_03: go to desk
+  3 goal clusters, biggest has 170 points, centroid (3.98, 2.50)
+  goal (3.45, 2.45), 0.54 m from the centroid, 42714 reachable pixels
+  found=True iterations=381 candidates=384 accepted=218 rejected_by F1=89 F2=77 F3=0 path_edges=29 path_length=9.71m time=0.5s
+tc_03 -> part1_output/tc_03/record.ttl
+tc_04: go to lamp
+  3 goal clusters, biggest has 129 points, centroid (-1.49, 6.75)
+  goal (-1.94, 6.68), 0.46 m from the centroid, 42714 reachable pixels
+  found=True iterations=1301 candidates=1307 accepted=570 rejected_by F1=549 F2=64 F3=139 path_edges=30 path_length=10.20m time=1.4s
+tc_04 -> part1_output/tc_04/record.ttl
+tc_05: go to refrigerator
+  6 goal clusters, biggest has 567 points, centroid (1.66, -0.11)
+  goal (1.99, -0.11), 0.32 m from the centroid, 42714 reachable pixels
+  found=True iterations=1947 candidates=1940 accepted=1250 rejected_by F1=439 F2=270 F3=110 path_edges=31 path_length=10.75m time=2.0s
+tc_05 -> part1_output/tc_05/record.ttl
+tc_06: go to sofa
+  18 goal clusters, biggest has 799 points, centroid (0.51, 8.69)
+  goal (0.74, 7.99), 0.73 m from the centroid, 42714 reachable pixels
+  found=False iterations=5000 candidates=4871 accepted=3184 rejected_by F1=345 F2=1241 F3=144 path_edges=0 path_length=0.00m time=5.3s
+tc_06 -> part1_output/tc_06/record.ttl
+tc_07: go to rug
+  15 goal clusters, biggest has 618 points, centroid (0.11, 7.63)
+  goal (0.80, 7.43), 0.71 m from the centroid, 42714 reachable pixels
+  found=False iterations=5000 candidates=4967 accepted=1719 rejected_by F1=2612 F2=456 F3=1305 path_edges=0 path_length=0.00m time=5.5s
+tc_07 -> part1_output/tc_07/record.ttl
+tc_08: go to rack
+  2 goal clusters, biggest has 136 points, centroid (3.65, 4.18)
+  goal (3.48, 3.79), 0.42 m from the centroid, 42714 reachable pixels
+  found=True iterations=255 candidates=256 accepted=118 rejected_by F1=96 F2=5 F3=39 path_edges=29 path_length=10.48m time=0.5s
+tc_08 -> part1_output/tc_08/record.ttl
+tc_09: go to door
+  56 goal clusters, biggest has 944 points, centroid (-2.12, 0.47)
+  goal (-2.12, 0.78), 0.32 m from the centroid, 42714 reachable pixels
+  found=True iterations=225 candidates=226 accepted=131 rejected_by F1=88 F2=9 F3=0 path_edges=30 path_length=10.85m time=0.3s
+tc_09 -> part1_output/tc_09/record.ttl
+tc_10: go to chair
+  41 goal clusters, biggest has 1101 points, centroid (-0.34, 4.03)
+  goal (-0.34, 4.72), 0.69 m from the centroid, 42714 reachable pixels
+  found=True iterations=33 candidates=37 accepted=9 rejected_by F1=21 F2=0 F3=15 path_edges=7 path_length=2.28m time=0.2s
+tc_10 -> part1_output/tc_10/record.ttl

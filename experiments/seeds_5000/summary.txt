@@ -1,0 +1,13 @@
+Robustness: final planner (round 7 code), RRT seed 0..4. Same map, goals and rules; only the RRT sampling changes.
+
+seed  part2 all four  geometry check   failure
+0     10/10           all consistent   -            (this is the submission: experiments/final)
+1     10/10           all consistent   -
+2     10/10           all consistent   -
+3      9/10           all consistent   tc_02: 1 collision at (-1.60, 3.59) next to the dining chairs.
+                                       Planner clearance 0.32 m, Habitat navmesh clearance 0.00:
+                                       a false-free pixel in the 0.25-0.35 m band (see experiments/map_check).
+4      9/10           all consistent   tc_07: no path in 5000 iterations (narrow north exit, 4260 F1 rejections).
+                                       With 20000 allowed it is found after 5218 iterations (experiments/param_sweep).
+
+Total: 48/50 case runs pass all four part2 items; the zone/person claims are consistent in all 50.

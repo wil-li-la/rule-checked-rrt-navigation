@@ -1,0 +1,11 @@
+Robustness after raising MAX_ITERATIONS 5000 -> 20000 (final code). Seeds 1-4 here; seed 0 = experiments/final.
+
+seed  part2 all four  geometry check   failure
+0     10/10           all consistent   -   (submission; identical records to round 7, every case finishes < 5000 iterations)
+1     10/10           all consistent   -
+2     10/10           all consistent   -
+3      9/10           all consistent   tc_02: 1 collision at (-1.60, 3.59), planner clearance 0.32 m, navmesh 0.00
+                                       (map/navmesh mismatch band; more iterations cannot fix this)
+4     10/10           all consistent   - (tc_07 narrow passage now solved; with 5000 it failed)
+
+Total: 49/50 case runs pass all four part2 items (was 48/50 with 5000).

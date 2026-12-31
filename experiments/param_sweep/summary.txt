@@ -1,0 +1,27 @@
+5 seeds x 10 cases per setting (planning only, no Habitat)
+
+setting              found candidates accept %  path m path edges  time s   (means over found runs)
+step 0.20           49/ 50        947     41.0   11.70       55.4    1.16
+step 0.35 (final)   49/ 50        500     32.8   11.48       32.0    0.72
+step 0.60           49/ 50        389     29.0   11.85       20.8    0.62
+bias 0.00           50/ 50        542     42.9   11.85       33.2    0.75
+bias 0.40           47/ 50        566     20.5   11.21       31.1    0.80
+bias 0.80           43/ 50       1547      8.5   11.52       32.1    1.96
+
+failed runs (setting, seed, case):
+  step 0.20, seed 1, tc_07
+  step 0.35 (final), seed 4, tc_07
+  step 0.60, seed 3, tc_07
+  bias 0.40, seed 1, tc_07
+  bias 0.40, seed 3, tc_07
+  bias 0.40, seed 4, tc_07
+  bias 0.80, seed 0, tc_04
+  bias 0.80, seed 0, tc_08
+  bias 0.80, seed 1, tc_03
+  bias 0.80, seed 1, tc_07
+  bias 0.80, seed 3, tc_03
+  bias 0.80, seed 3, tc_07
+  bias 0.80, seed 4, tc_07
+
+seed 4 tc_07, max iterations 5000: found=False iterations=5000 candidates=4973
+seed 4 tc_07, max iterations 20000: found=True iterations=5218 candidates=5188

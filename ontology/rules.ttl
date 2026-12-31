@@ -1,0 +1,54 @@
+# The three rules every path segment must pass, written in SHACL (a W3C language for
+# constraints on graph data). The planner accepts an edge only if it conforms.
+#   F1: stay at least 0.25 m away from obstacles
+#   F2: enter a restricted zone only if that zone contains the goal
+#   F3: never enter a person's personal space
+
+@prefix hw2: <http://taica.course/hw2/ontology#> .
+@prefix sh:  <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Clearance threshold theta = 0.25 m.
+# The Habitat robot is about 0.1 m in radius and the 2D map is only an
+# approximation, so I leave about 0.15 m extra margin.
+# Note: written as "0.25"^^xsd:double, not 0.25, because 0.25 alone is an
+# xsd:decimal and the recorded clearance is an xsd:double.
+
+hw2:FeasibleEdgeShape
+    a sh:NodeShape ;
+    sh:targetClass hw2:Edge ;
+
+    # F1: obstacleClearance(e) >= theta
+    # every edge must have exactly one clearance value, it must be a double,
+    # and it must be at least 0.25 m
+    sh:property [
+        sh:path hw2:obstacleClearance ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:double ;
+        sh:minInclusive "0.25"^^xsd:double ;
+        sh:message "F1: obstacle clearance is missing or smaller than 0.25 m." ;
+    ] ;
+
+    # F2: the edge may only enter restricted zones that contain the goal.
+    # Every zone reached through entersRestrictedZone must itself say
+    # containsGoal true. (If the edge enters no zone, there is nothing to check.)
+    sh:property [
+        sh:path hw2:entersRestrictedZone ;
+        sh:node [
+            a sh:NodeShape ;
+            sh:property [
+                sh:path hw2:containsGoal ;
+                sh:minCount 1 ;
+                sh:hasValue true ;
+            ] ;
+        ] ;
+        sh:message "F2: edge enters a restricted zone that does not contain the goal." ;
+    ] ;
+
+    # F3: the edge must not enter any personal space
+    sh:property [
+        sh:path hw2:entersPersonalSpace ;
+        sh:maxCount 0 ;
+        sh:message "F3: edge enters a personal space." ;
+    ] .

@@ -1,0 +1,21 @@
+30 seeds (0..29) x 10 cases, iteration limit 20000, planning only (no simulator)
+Python 3.11.11, Darwin arm64; times are CPU seconds per run
+
+case   goal          found  RRT length m          ref m  RRT/ref  candidates       time s       A* s
+                            mean (min-max)               mean     median (max)     median (max)
+tc_01  cooktop       30/30  16.56 (15.16-18.43)   13.12     1.26  355 (897)        0.71 (1.39)  0.08
+tc_02  stair         30/30  19.72 (18.28-22.54)   16.44     1.20  515 (1359)       0.87 (2.06)  0.09
+tc_03  desk          30/30  9.30 (7.70-14.42)      6.84     1.36  587 (3481)       1.00 (4.42)  0.04
+tc_04  lamp          30/30  10.24 (8.95-16.40)     8.30     1.23  186 (2835)       0.48 (3.74)  0.04
+tc_05  refrigerator  30/30  10.69 (9.69-11.90)     8.73     1.22  322 (742)        0.65 (1.05)  0.07
+tc_06  sofa          30/30  11.46 (10.56-12.40)    9.51     1.20  276 (853)        0.57 (1.22)  0.04
+tc_07  rug           30/30  14.32 (13.25-15.68)   12.14     1.18  1525 (5561)      2.23 (7.88)  0.06
+tc_08  rack          30/30  11.22 (9.89-14.54)     8.60     1.30  436 (2550)       0.80 (3.75)  0.05
+tc_09  door          30/30  10.60 (9.50-12.78)     8.57     1.24  290 (1427)       0.58 (1.97)  0.04
+tc_10  chair         30/30  2.07 (1.75-3.45)       1.72     1.20  10 (602)         0.27 (0.94)  0.01
+
+found: 300/300
+RRT length / reference length: mean 1.24, median 1.21, worst 2.11
+time per run: median 0.68 s, worst 7.88 s
+SHACL checks: 176968 calls, 0.81 ms each, 49% of all planning time
+reference path edges that break a rule: 0

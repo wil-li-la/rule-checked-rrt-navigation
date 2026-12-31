@@ -1,0 +1,6 @@
+numpy==1.26.4
+scipy==1.17.1
+opencv-python==4.8.0.76
+rdflib==7.6.0
+pyshacl==0.40.2
+matplotlib==3.9.4

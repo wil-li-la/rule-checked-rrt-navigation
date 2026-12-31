@@ -1,0 +1,34 @@
+theta = 0.25 m; navmesh agent radius 0.1 m
+
+map variant                   free px false free      % clusters biggest
+current map.npz                 42714        944   2.21       29     645
+low cut -1.45                   42454        904   2.13       29     645
+low cut -1.50                   41931        868   2.07       29     645
+low cut -1.55                   41838        837   2.00       30     645
+
+current map: false-free clusters (centre, pixels, map clearance there)
+  ( 2.57, -0.34)   645 px  clearance 0.25-0.48 m  low points (-1.62<y<=-1.40) within 0.3 m: []
+  (-1.95,  6.49)    42 px  clearance 0.25-0.33 m  low points (-1.62<y<=-1.40) within 0.3 m: [('floor', 45), ('chair', 5), ('door', 1)]
+  ( 1.78,  5.52)    34 px  clearance 0.25-0.31 m  low points (-1.62<y<=-1.40) within 0.3 m: [('floor', 66), ('wall', 3)]
+  (-1.04,  3.24)    34 px  clearance 0.25-0.36 m  low points (-1.62<y<=-1.40) within 0.3 m: [('floor', 20), ('chair', 18), ('rug', 17)]
+  (-0.68,  1.80)    27 px  clearance 0.25-0.32 m  low points (-1.62<y<=-1.40) within 0.3 m: [('floor', 87), ('base-cabinet', 8)]
+  (-0.73,  1.14)    24 px  clearance 0.25-0.32 m  low points (-1.62<y<=-1.40) within 0.3 m: [('floor', 91), ('table', 1), ('base-cabinet', 1)]
+  (-1.60,  3.68)    22 px  clearance 0.25-0.32 m  low points (-1.62<y<=-1.40) within 0.3 m: [('floor', 40), ('chair', 3), ('rug', 2)]
+  (-1.59,  6.10)    22 px  clearance 0.25-0.32 m  low points (-1.62<y<=-1.40) within 0.3 m: [('floor', 51), ('door', 1)]
+
+false-free share by map clearance (current map):
+  0.25-0.30 m:   453 of   5586 free px (8.11%)
+  0.30-0.35 m:   196 of   4314 free px (4.54%)
+  0.35-0.40 m:   163 of   4631 free px (3.52%)
+  0.40-0.50 m:   132 of   7959 free px (1.66%)
+  0.50-9.00 m:     0 of  20224 free px (0.00%)
+
+saved figures/map_vs_navmesh.png
+
+follow-up (inline check):
+blob centre (2.57,-0.34) snaps to (3.16,-1.37,-0.10): navmesh has no floor there at all, and the scan has no points there.
+false-free share WITHOUT the big blob:
+  0.25-0.30 m: 262 of 5586 (4.69%)
+  0.30-0.35 m:  36 of 4314 (0.83%)
+  0.35-0.40 m:   1 of 4631 (0.02%)
+  0.40-0.50 m:   0 of 7959 (0.00%)
